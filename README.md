@@ -2,11 +2,11 @@
 
 **Sistema de gestión para talleres automotrices** · desarrollado por **Nexo Sistemas** (Ecuador)
 
-Recepción de vehículos, órdenes de trabajo, repuestos y caja en un solo programa, pensado para talleres mecánicos de barrio y negocios en crecimiento. Se instala en el computador del local y **vende sin depender de Internet**.
+Recepción de vehículos, órdenes de trabajo, repuestos y caja en un solo programa, pensado para talleres mecánicos de barrio y negocios en crecimiento. Se instala en el computador del local y **funciona sin depender de Internet**. Puedes probarlo gratis durante 7 días.
 
 **Versión actual: 1.1.0**
 
-Países: Ecuador, Venezuela, Colombia y España (edición propia).
+Países: Ecuador, Venezuela y Colombia.
 
 ---
 
@@ -14,17 +14,18 @@ Países: Ecuador, Venezuela, Colombia y España (edición propia).
 
 | Módulo | Qué puedes hacer |
 | --- | --- |
-| **Recepción y órdenes** | Recibir el vehículo por pasos, imprimir la orden de ingreso y seguir cada trabajo hasta la entrega |
+| **Recepción y órdenes** | Recibir el vehículo por pasos con **fotos** de rayones, golpes y kilometraje, imprimir la orden de ingreso y seguir cada trabajo hasta la entrega |
 | **Agenda** | Organizar las citas de la semana y convertirlas en orden de trabajo |
 | **Clientes y vehículos** | Ver la ficha y el historial de cada uno, y recordar el próximo mantenimiento |
 | **Ventas y caja** | Hacer cotizaciones y comprobantes internos, cobrar, contar la caja por billetes y ver lo que te deben |
 | **Inventario** | Controlar repuestos y stock bajo, descontar lo usado en cada orden y cargar tu lista desde Excel |
 | **Compras** | Registrar compras y proveedores, y llevar las cuentas por pagar |
-| **Reportes** | Consultar catorce reportes en pantalla, Excel o PDF |
-| **Personal** | Llevar técnicos, asistencia y comisiones que se calculan solas |
+| **Reportes** | Consultar veinte reportes en pantalla, Excel o PDF |
+| **Técnicos y horas** | Marcar Iniciar, Pausar y Terminar en cada trabajo, ver horas trabajadas y no trabajadas, y pagar por servicio con liquidación y recibo |
+| **Ganancias** | Margen de cada orden en un reporte diario, ganancia neta desglosada y cuánto deja cada hora de trabajo (solo administrador y encargado) |
 | **Administración** | Dar permisos por rol, configurar el IVA y guardar respaldos automáticos con copia a USB o a la nube |
 
-> **Importante:** TallerControl no emite facturas electrónicas autorizadas por el SRI (Ecuador), el SENIAT (Venezuela) ni la DIAN (Colombia); los comprobantes que imprime son internos. En la edición España, los comprobantes son internos y no válidos como factura (Veri*factu). Si tu taller debe facturar electrónicamente, usa para eso tu sistema de facturación.
+> **Importante:** TallerControl no emite facturas electrónicas autorizadas por el SRI (Ecuador), el SENIAT (Venezuela) ni la DIAN (Colombia); los comprobantes que imprime son internos. Si tu taller debe facturar electrónicamente, usa para eso tu sistema de facturación.
 
 ---
 
@@ -47,12 +48,6 @@ También puedes buscar actualizaciones en cualquier momento desde **Acerca de �
 - Windows 10 u 11 (64 bits)
 - Microsoft Edge (viene incluido en Windows)
 - El instalador completo no necesita Internet. Internet solo hace falta para las actualizaciones, WhatsApp, las copias en la nube y, en Venezuela, la tasa del BCV
-
----
-
-## Edición España
-
-Trabaja en euros, con IVA español, NIF/CIF, matrículas, presupuestos y cobro con Bizum. Sus comprobantes dicen «Comprobante interno · No válido como factura». Se actualiza por separado y con los mismos pasos.
 
 ---
 
